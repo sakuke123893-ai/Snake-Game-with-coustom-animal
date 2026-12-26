@@ -1,6 +1,11 @@
 # Animal Feast (Snake Game)
 
-A fun, interactive twist on the classic Snake game built with **Python** and **Pygame**. Players can choose different animal avatars, each hunting for their favorite food!
+A fun, interactive twist on the classic Snake game built with **Python** / **Pygame** (desktop) and **HTML5 Canvas** (web). Players can choose different animal avatars, each hunting for their favorite food!
+
+## Play Online
+
+Play directly in your browser via GitHub Pages:
+👉 **[Play Animal Feast Online](https://sakuke123893-ai.github.io/Snake-Game-with-coustom-animal/)**
 
 ## Features
 
